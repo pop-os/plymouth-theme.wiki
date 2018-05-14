@@ -22,6 +22,8 @@ All horizontally and vertically-centered as a group.
 
 ![Some alignment guides](https://i.imgur.com/feL1V84.png)
 
+The text-entry cursor should blink if possible; if not, it should be always-visible to help hint that users can type in this entry.
+
 # HiDPI
 
 If the display is HiDPI (192+ DPI according to GNOME), we should double all graphics and pixel calculations (so they approximate the same physical size as on a display that is half the resolution). If we're using vector graphics, the graphics should remain crisp; otherwise we may need @2x assets or to just always use twice-as-big assets and scale them down on loDPI.
