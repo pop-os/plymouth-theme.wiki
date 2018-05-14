@@ -6,10 +6,6 @@ The Pop!\_OS boot screen is designed to display while the OS is loading (typical
 
 Normally, the boot is very fast so we just want to display an all-black screen (to avoid flashing between black and a fast boot screen). We should test if a blank brand warm gray background feels cleaner transitioning to GDM, but I suspect it will just add more potential for flashing.
 
-![Boot with logo](https://i.imgur.com/9Z9iyVP.png)
-
-If we can detect that the boot is going to take a long time, we could use a brand warm gray background with a blue Pop! logo at 128px horizontally and vertically centered.
-
 # Decryption
 
 ![Decryption Mockup](https://i.imgur.com/g5dUENF.png)
